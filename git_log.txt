@@ -1,0 +1,8 @@
+aef24e2 update youtube link
+3a555f1 feat: complete onboarding buddy rebranding and landing page
+1596abb Update README with architecture, workflow, tech stack and demo links
+52ac502 chore: delete frontend README and stage remaining frontend files
+1276365 docs: update README with full installation guide, problem statement, and project overview
+99cac34 Added frontend code
+f4f5597 complete backend with RAG, persona detection, checklist, HR report
+8722038 first commit
